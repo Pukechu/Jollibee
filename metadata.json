@@ -1,0 +1,6 @@
+{
+  "name": "Jollibee Fan Portal",
+  "description": "A high-converting, joyful, energetic, and fully interactive landing and ordering portal for Jollibee lovers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
